@@ -1,0 +1,2 @@
+# robust-h2-supply-chain-compliance-under-uncertainty
+Code, data and results for robust hydrogen supply-chain design under life-cycle emission and weather uncertainty, tested against the EU Taxonomy limit (3 kg CO2e/kg H2) in Ireland and western Andalusia. Scenario-based robust MILP (Pyomo) with certified uncoverable scenarios; prices of reliability and compliance. Companion to a paper under review.
