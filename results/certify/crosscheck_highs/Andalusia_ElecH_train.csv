@@ -1,0 +1,210 @@
+i,year,draw,s_min_frac,s_optimal,e_min,e_optimal,e_lb,status,msg,certified_class,old_cause
+0,2005,0,0.0,True,4.603480466050889,True,4.602559769957678,ok,,emission-driven (certified),emission
+8,2005,8,0.0,True,3.4403815046210435,True,3.4396934283201195,ok,,emission-driven (certified),emission
+11,2005,11,0.0,True,3.1825860853572587,True,3.1819495681401877,ok,,emission-driven (certified),emission
+18,2005,18,0.0,True,3.500573859961432,True,3.49987374518944,ok,,emission-driven (certified),emission
+26,2005,26,0.0,True,3.755529082843915,True,3.7547779770273455,ok,,emission-driven (certified),emission
+27,2005,27,0.0,True,4.809900039381144,True,4.808938059373268,ok,,emission-driven (certified),emission
+28,2005,28,0.0,True,3.663211141413453,True,3.6624784991851698,ok,,emission-driven (certified),emission
+29,2005,29,0.0,True,3.855583402481945,True,3.8548122858014486,ok,,emission-driven (certified),emission
+33,2005,33,0.0,True,5.59902801884234,True,5.597908213238571,ok,,emission-driven (certified),emission
+34,2005,34,0.0,True,4.104843795935851,True,4.104022827176665,ok,,emission-driven (certified),emission
+40,2005,40,0.0,True,3.07932352439821,True,3.0787076596933307,ok,,emission-driven (certified),emission
+42,2005,42,0.0,True,6.30986444718172,True,6.308602474292284,ok,,emission-driven (certified),emission
+48,2005,48,0.0,True,4.217397296042748,True,4.21655381658354,ok,,emission-driven (certified),emission
+50,2006,0,0.0,True,4.610146637678768,True,4.609224608351232,ok,,emission-driven (certified),emission
+58,2006,8,0.0,True,3.444302868390079,True,3.443614007816401,ok,,emission-driven (certified),emission
+61,2006,11,0.0,True,3.185415771524688,True,3.1847786883703826,ok,,emission-driven (certified),emission
+68,2006,18,0.0,True,3.5041657135999453,True,3.503464880457225,ok,,emission-driven (certified),emission
+76,2006,26,0.0,True,3.7598545548285416,True,3.759102583917576,ok,,emission-driven (certified),emission
+77,2006,27,0.0,True,4.816998580525277,True,4.816035180809172,ok,,emission-driven (certified),emission
+78,2006,28,0.0,True,3.668236576406303,True,3.6675029290910217,ok,,emission-driven (certified),emission
+79,2006,29,0.0,True,3.860112028061939,True,3.859340005656327,ok,,emission-driven (certified),emission
+83,2006,33,0.0,True,5.605724643481572,True,5.604603498552875,ok,,emission-driven (certified),emission
+84,2006,34,0.0,True,4.110789330677984,True,4.1099671728118485,ok,,emission-driven (certified),emission
+90,2006,40,0.0,True,3.0833956841881838,True,3.082779005051346,ok,,emission-driven (certified),emission
+92,2006,42,0.0,True,6.319452358271885,True,6.318188467800231,ok,,emission-driven (certified),emission
+98,2006,48,0.0,True,4.223554696575141,True,4.2227099856358254,ok,,emission-driven (certified),emission
+100,2007,0,1.4909749209392258e-17,True,4.678179135652379,True,4.677243499825249,ok,,emission-driven (certified),emission
+108,2007,8,1.4909749209392258e-17,True,3.484322866008349,True,3.483626001435148,ok,,emission-driven (certified),emission
+111,2007,11,1.4909749209392258e-17,True,3.21429450870668,True,3.2136516498049383,ok,,emission-driven (certified),emission
+116,2007,16,1.4909749209392258e-17,True,3.00089531447012,True,3.0002951354072263,ok,,emission-driven (certified),emission
+118,2007,18,1.4909749209392258e-17,True,3.540822851913289,True,3.5401146873429066,ok,,emission-driven (certified),emission
+126,2007,26,1.4909749209392258e-17,True,3.803998732394924,True,3.803237932648445,ok,,emission-driven (certified),emission
+127,2007,27,1.4909749209392258e-17,True,4.889443682896205,True,4.888465794159626,ok,,emission-driven (certified),emission
+128,2007,28,1.4909749209392258e-17,True,3.719524319214755,True,3.718780414350912,ok,,emission-driven (certified),emission
+129,2007,29,1.4909749209392258e-17,True,3.9063295165684986,True,3.905548250665185,ok,,emission-driven (certified),emission
+133,2007,33,1.4909749209392258e-17,True,5.674067933698297,True,5.672933120111558,ok,,emission-driven (certified),emission
+134,2007,34,1.4909749209392258e-17,True,4.171467273412705,True,4.170632979958023,ok,,emission-driven (certified),emission
+140,2007,40,1.4909749209392258e-17,True,3.1249546505821746,True,3.124329659652058,ok,,emission-driven (certified),emission
+142,2007,42,1.4909749209392258e-17,True,6.417303055527398,True,6.416019594916293,ok,,emission-driven (certified),emission
+148,2007,48,1.4909749209392258e-17,True,4.286394863709566,True,4.285537584736824,ok,,emission-driven (certified),emission
+150,2008,0,0.0,True,4.518842518637251,True,4.517938750133523,ok,,emission-driven (certified),emission
+158,2008,8,0.0,True,3.390593380492146,True,3.389915261816048,ok,,emission-driven (certified),emission
+161,2008,11,0.0,True,3.146658593176538,True,3.146029261457903,ok,,emission-driven (certified),emission
+168,2008,18,0.0,True,3.454969405659273,True,3.454278411778141,ok,,emission-driven (certified),emission
+176,2008,26,0.0,True,3.7006101442370873,True,3.69987002220824,ok,,emission-driven (certified),emission
+177,2008,27,0.0,True,4.719772454072946,True,4.718828499582132,ok,,emission-driven (certified),emission
+178,2008,28,0.0,True,3.599405028039962,True,3.598685147034354,ok,,emission-driven (certified),emission
+179,2008,29,0.0,True,3.798085096843866,True,3.7973254798244978,ok,,emission-driven (certified),emission
+183,2008,33,0.0,True,5.5140034206616,True,5.512900619977469,ok,,emission-driven (certified),emission
+184,2008,34,0.0,True,4.02935551196396,True,4.028549640861567,ok,,emission-driven (certified),emission
+190,2008,40,0.0,True,3.027620798245421,True,3.027015274085772,ok,,emission-driven (certified),emission
+192,2008,42,0.0,True,6.188130240510191,True,6.186892614462089,ok,,emission-driven (certified),emission
+198,2008,48,0.0,True,4.139219029481806,True,4.13839118567591,ok,,emission-driven (certified),emission
+200,2009,0,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+201,2009,1,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+202,2009,2,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+203,2009,3,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+204,2009,4,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+205,2009,5,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+206,2009,6,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+207,2009,7,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+208,2009,8,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+209,2009,9,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+210,2009,10,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+211,2009,11,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+212,2009,12,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+213,2009,13,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+214,2009,14,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+215,2009,15,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+216,2009,16,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+217,2009,17,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+218,2009,18,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+219,2009,19,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+220,2009,20,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+221,2009,21,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+222,2009,22,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+223,2009,23,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+224,2009,24,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+225,2009,25,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+226,2009,26,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+227,2009,27,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+228,2009,28,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+229,2009,29,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+230,2009,30,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+231,2009,31,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+232,2009,32,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+233,2009,33,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+234,2009,34,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+235,2009,35,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+236,2009,36,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+237,2009,37,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+238,2009,38,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+239,2009,39,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+240,2009,40,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+241,2009,41,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+242,2009,42,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+243,2009,43,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+244,2009,44,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+245,2009,45,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+246,2009,46,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+247,2009,47,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+248,2009,48,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+249,2009,49,0.0089107878153182,True,,,,demand cannot be met,"solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the a",demand-driven (certified),demand
+250,2010,0,0.0,True,4.472159165094392,True,4.471264733261373,ok,,emission-driven (certified),emission
+258,2010,8,0.0,True,3.3631319796433528,True,3.362459353247424,ok,,emission-driven (certified),emission
+261,2010,11,0.0,True,3.126842235731289,True,3.126216867284143,ok,,emission-driven (certified),emission
+268,2010,18,0.0,True,3.429815571848627,True,3.4291296087342573,ok,,emission-driven (certified),emission
+276,2010,26,0.0,True,3.6703187642411694,True,3.669584700488322,ok,,emission-driven (certified),emission
+277,2010,27,0.0,True,4.670061206843094,True,4.669127194601725,ok,,emission-driven (certified),emission
+278,2010,28,0.0,True,3.564211790965661,True,3.563498948607468,ok,,emission-driven (certified),emission
+279,2010,29,0.0,True,3.766371027537583,True,3.765617753332075,ok,,emission-driven (certified),emission
+283,2010,33,0.0,True,5.4671068039783925,True,5.466013382617597,ok,,emission-driven (certified),emission
+284,2010,34,0.0,True,3.987718795140229,True,3.986921251381201,ok,,emission-driven (certified),emission
+292,2010,42,0.0,True,6.120985878176677,True,6.119761681001042,ok,,emission-driven (certified),emission
+298,2010,48,0.0,True,4.096098611646104,True,4.095279391923775,ok,,emission-driven (certified),emission
+300,2011,0,0.0,True,4.56632044761895,True,4.565407183529427,ok,,emission-driven (certified),emission
+308,2011,8,0.0,True,3.41852218894932,True,3.41783848451153,ok,,emission-driven (certified),emission
+311,2011,11,0.0,True,3.1668122355363946,True,3.1661788730892875,ok,,emission-driven (certified),emission
+318,2011,18,0.0,True,3.4805513710633416,True,3.479855260789129,ok,,emission-driven (certified),emission
+326,2011,26,0.0,True,3.731417099587533,True,3.730670816167616,ok,,emission-driven (certified),emission
+327,2011,27,0.0,True,4.7703298130982335,True,4.769375747135614,ok,,emission-driven (certified),emission
+328,2011,28,0.0,True,3.635197272676281,True,3.634470233221746,ok,,emission-driven (certified),emission
+329,2011,29,0.0,True,3.8303389564313552,True,3.829572888640069,ok,,emission-driven (certified),emission
+333,2011,33,0.0,True,5.5616982426354165,True,5.560585902986889,ok,,emission-driven (certified),emission
+334,2011,34,0.0,True,4.071700907792762,True,4.070886567611203,ok,,emission-driven (certified),emission
+340,2011,40,0.0,True,3.056623608869428,True,3.0560122841476542,ok,,emission-driven (certified),emission
+342,2011,42,0.0,True,6.256417435504987,True,6.255166152017885,ok,,emission-driven (certified),emission
+348,2011,48,0.0,True,4.18307337970078,True,4.18223676502484,ok,,emission-driven (certified),emission
+350,2012,0,0.0,True,4.641865967846823,True,4.640937594653254,ok,,emission-driven (certified),emission
+358,2012,8,0.0,True,3.4629617087323976,True,3.4622691163906514,ok,,emission-driven (certified),emission
+361,2012,11,0.0,True,3.198880133804424,True,3.1982403577776632,ok,,emission-driven (certified),emission
+368,2012,18,0.0,True,3.5212566614235583,True,3.5205524100912737,ok,,emission-driven (certified),emission
+376,2012,26,0.0,True,3.780436244240689,True,3.779680156991841,ok,,emission-driven (certified),emission
+377,2012,27,0.0,True,4.850775234177674,True,4.849805079130839,ok,,emission-driven (certified),emission
+378,2012,28,0.0,True,3.6921488667994415,True,3.691410437026082,ok,,emission-driven (certified),emission
+379,2012,29,0.0,True,3.881660373648875,True,3.8808840415741455,ok,,emission-driven (certified),emission
+383,2012,33,0.0,True,5.637588876777789,True,5.636461359002434,ok,,emission-driven (certified),emission
+384,2012,34,0.0,True,4.139079688328346,True,4.13825187239068,ok,,emission-driven (certified),emission
+390,2012,40,0.0,True,3.102772050127377,True,3.102151495717352,ok,,emission-driven (certified),emission
+392,2012,42,0.0,True,6.365074063572578,True,6.363801048759864,ok,,emission-driven (certified),emission
+398,2012,48,0.0,True,4.252853165226487,True,4.252002594593441,ok,,emission-driven (certified),emission
+400,2013,0,0.0,True,4.5286983178914735,True,4.527792578227896,ok,,emission-driven (certified),emission
+408,2013,8,0.0,True,3.3963910371184416,True,3.395711758911018,ok,,emission-driven (certified),emission
+411,2013,11,0.0,True,3.15084222665846,True,3.1502120582131283,ok,,emission-driven (certified),emission
+418,2013,18,0.0,True,3.460279888255263,True,3.459587832277612,ok,,emission-driven (certified),emission
+419,2013,19,0.0,True,2.876362690346372,True,2.875787417808303,ok,,coverable (witness),emission
+426,2013,26,0.0,True,3.7070052666461724,True,3.706263865592843,ok,,emission-driven (certified),emission
+427,2013,27,0.0,True,4.730267502868545,True,4.729321449367971,ok,,emission-driven (certified),emission
+428,2013,28,0.0,True,3.606835031529152,True,3.606113664522846,ok,,emission-driven (certified),emission
+429,2013,29,0.0,True,3.804780577714372,True,3.804019621598829,ok,,emission-driven (certified),emission
+433,2013,33,0.0,True,5.523904244074117,True,5.522799463225303,ok,,emission-driven (certified),emission
+434,2013,34,0.0,True,4.038145864230382,True,4.037338235057535,ok,,emission-driven (certified),emission
+440,2013,40,0.0,True,3.0336414037235713,True,3.033034675442827,ok,,emission-driven (certified),emission
+442,2013,42,0.0,True,6.2023057721716945,True,6.201065311017261,ok,,emission-driven (certified),emission
+448,2013,48,0.0,True,4.148322621012708,True,4.147492956488506,ok,,emission-driven (certified),emission
+450,2014,0,0.0,True,4.589525880558498,True,4.588607975382387,ok,,emission-driven (certified),emission
+458,2014,8,0.0,True,3.432172744178556,True,3.4314863096297206,ok,,emission-driven (certified),emission
+461,2014,11,0.0,True,3.176662580871583,True,3.176027248355409,ok,,emission-driven (certified),emission
+468,2014,18,0.0,True,3.493054877332008,True,3.4923562663565413,ok,,emission-driven (certified),emission
+476,2014,26,0.0,True,3.746474385189269,True,3.745725090312231,ok,,emission-driven (certified),emission
+477,2014,27,0.0,True,4.795040356073142,True,4.794081348001927,ok,,emission-driven (certified),emission
+478,2014,28,0.0,True,3.6526911809085494,True,3.6519606426723676,ok,,emission-driven (certified),emission
+479,2014,29,0.0,True,3.846103434616315,True,3.8453342139293922,ok,,emission-driven (certified),emission
+483,2014,33,0.0,True,5.58500968474368,True,5.583892682806732,ok,,emission-driven (certified),emission
+484,2014,34,0.0,True,4.092397750816025,True,4.0915792712658625,ok,,emission-driven (certified),emission
+490,2014,40,0.0,True,3.070799096120635,True,3.070184936301411,ok,,emission-driven (certified),emission
+492,2014,42,0.0,True,6.28979365805868,True,6.288535699327069,ok,,emission-driven (certified),emission
+498,2014,48,0.0,True,4.204507743097426,True,4.203666841548807,ok,,emission-driven (certified),emission
+500,2015,0,0.0,True,4.697926801056837,True,4.696987215696625,ok,,emission-driven (certified),emission
+508,2015,8,0.0,True,3.4959393955492657,True,3.495240207670156,ok,,emission-driven (certified),emission
+511,2015,11,0.0,True,3.2226770855068803,True,3.222032550089779,ok,,emission-driven (certified),emission
+516,2015,16,0.0,True,3.008509725277476,True,3.0079080233324205,ok,,emission-driven (certified),emission
+518,2015,18,0.0,True,3.55146325060007,True,3.55075295794995,ok,,emission-driven (certified),emission
+526,2015,26,0.0,True,3.81681237990312,True,3.8160490174271398,ok,,emission-driven (certified),emission
+527,2015,27,0.0,True,4.910472186691079,True,4.909490092253741,ok,,emission-driven (certified),emission
+528,2015,28,0.0,True,3.734411515988333,True,3.7336646336851356,ok,,emission-driven (certified),emission
+529,2015,29,0.0,True,3.9197449801490936,True,3.918961031153064,ok,,emission-driven (certified),emission
+533,2015,33,0.0,True,5.693905812183416,True,5.6927670310209795,ok,,emission-driven (certified),emission
+534,2015,34,0.0,True,4.189080145881696,True,4.188242329852519,ok,,emission-driven (certified),emission
+540,2015,40,0.0,True,3.1370178936990443,True,3.1363904901203044,ok,,emission-driven (certified),emission
+542,2015,42,0.0,True,6.445705993631247,True,6.4444168524325205,ok,,emission-driven (certified),emission
+548,2015,48,0.0,True,4.304635360993851,True,4.303774433921652,ok,,emission-driven (certified),emission
+550,2016,0,0.0,True,4.590954175858753,True,4.590035985023581,ok,,emission-driven (certified),emission
+558,2016,8,0.0,True,3.433012936384001,True,3.4323263337967242,ok,,emission-driven (certified),emission
+561,2016,11,0.0,True,3.177268870010199,True,3.1766334162361973,ok,,emission-driven (certified),emission
+568,2016,18,0.0,True,3.493824468629303,True,3.493125703735577,ok,,emission-driven (certified),emission
+576,2016,26,0.0,True,3.747401161703872,True,3.746651681471531,ok,,emission-driven (certified),emission
+577,2016,27,0.0,True,4.796561290954632,True,4.795601978696441,ok,,emission-driven (certified),emission
+578,2016,28,0.0,True,3.6537679316408602,True,3.6530371780545323,ok,,emission-driven (certified),emission
+579,2016,29,0.0,True,3.8470737388619294,True,3.8463043241141572,ok,,emission-driven (certified),emission
+583,2016,33,0.0,True,5.586444504912393,True,5.585327216011411,ok,,emission-driven (certified),emission
+584,2016,34,0.0,True,4.093671642309334,True,4.092852907980872,ok,,emission-driven (certified),emission
+590,2016,40,0.0,True,3.0716715979124554,True,3.071057263592873,ok,,emission-driven (certified),emission
+592,2016,42,0.0,True,6.291847965855387,True,6.290589596262216,ok,,emission-driven (certified),emission
+598,2016,48,0.0,True,4.20582702899841,True,4.2049858635926105,ok,,emission-driven (certified),emission
+600,2017,0,0.0,True,4.613695402238796,True,4.612772663158348,ok,,emission-driven (certified),emission
+608,2017,8,0.0,True,3.446390422918728,True,3.4457011448341444,ok,,emission-driven (certified),emission
+611,2017,11,0.0,True,3.186922166881353,True,3.186284782447977,ok,,emission-driven (certified),emission
+618,2017,18,0.0,True,3.5060778520219227,True,3.505376636451518,ok,,emission-driven (certified),emission
+619,2017,19,0.0,True,2.927207863337552,True,2.9266224217648844,ok,,coverable (witness),emission
+626,2017,26,0.0,True,3.7621572380688364,True,3.761404806621223,ok,,emission-driven (certified),emission
+627,2017,27,0.0,True,4.820777518819463,True,4.819813363315699,ok,,emission-driven (certified),emission
+628,2017,28,0.0,True,3.67091188790395,True,3.6701777055263696,ok,,emission-driven (certified),emission
+629,2017,29,0.0,True,3.8625228609748987,True,3.861750356402704,ok,,emission-driven (certified),emission
+633,2017,33,0.0,True,5.609289619830536,True,5.60816776190657,ok,,emission-driven (certified),emission
+634,2017,34,0.0,True,4.113954461154833,True,4.113131670262602,ok,,emission-driven (certified),emission
+640,2017,40,0.0,True,3.0855635156140946,True,3.0849464029109717,ok,,emission-driven (certified),emission
+642,2017,42,0.0,True,6.324556523148047,True,6.323291611843417,ok,,emission-driven (certified),emission
+648,2017,48,0.0,True,4.22683261469832,True,4.22598724817538,ok,,emission-driven (certified),emission
