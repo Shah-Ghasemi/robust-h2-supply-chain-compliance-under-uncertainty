@@ -1,0 +1,15 @@
+{
+ "region": "Andalusia",
+ "tech": "AllTech",
+ "design": "nominal",
+ "lcaset": "v2",
+ "n": 600,
+ "short_rate": 1.0,
+ "emis_rate": 0.0,
+ "emis_rate_338": 0.0,
+ "mean_short_frac": 0.027478336314367666,
+ "p95_short_frac": 0.038212932072392264,
+ "e_median": 1.3227449620500273,
+ "e_p95": 1.5451022571818052,
+ "e_max": 1.6359068795818315
+}

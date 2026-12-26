@@ -1,0 +1,15 @@
+{
+ "region": "Ireland",
+ "tech": "ElecH",
+ "design": "nominal",
+ "lcaset": "v2wide",
+ "n": 600,
+ "short_rate": 1.0,
+ "emis_rate": 0.23166666666666666,
+ "emis_rate_338": 0.16833333333333333,
+ "mean_short_frac": 0.038663117079910984,
+ "p95_short_frac": 0.058987382738356776,
+ "e_median": 2.075889570001646,
+ "e_p95": 4.495804182830689,
+ "e_max": 5.83598981615951
+}

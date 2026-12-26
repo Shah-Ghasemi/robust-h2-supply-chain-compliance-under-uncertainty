@@ -1,0 +1,16 @@
+{
+ "region": "Ireland",
+ "tech": "AllTech",
+ "design": "demand",
+ "lcaset": "v2wide",
+ "cost_nominal": 2.5983774330626423,
+ "n": 600,
+ "short_rate": 0.16666666666666666,
+ "emis_rate": 0.0,
+ "emis_rate_338": 0.0,
+ "mean_short_frac": 0.00014501719058653185,
+ "p95_short_frac": 0.0008701031435189366,
+ "e_median": 0.46384058864540745,
+ "e_p95": 0.7422385092113472,
+ "e_max": 0.8743306475785269
+}

@@ -1,0 +1,16 @@
+{
+ "region": "Andalusia",
+ "tech": "AllTech",
+ "design": "comply",
+ "lcaset": "v2wide",
+ "cost_nominal": 6.72008214267828,
+ "n": 600,
+ "short_rate": 0.0,
+ "emis_rate": 0.145,
+ "emis_rate_338": 0.09166666666666666,
+ "mean_short_frac": 0.0,
+ "p95_short_frac": 0.0,
+ "e_median": 1.7887027302604197,
+ "e_p95": 3.922374710494878,
+ "e_max": 4.979795926328387
+}
