@@ -1,0 +1,136 @@
+{
+ "region": "Andalusia",
+ "tech": "AllTech",
+ "lcaset": "v2wide",
+ "width": 1.5,
+ "solver": "gurobi",
+ "m2": {
+  "region": "Andalusia",
+  "tech": "AllTech",
+  "comply": true,
+  "lcaset": "v2wide",
+  "width": 1.5,
+  "status": "converged: no violated coverable training scenario (194 of 650 scenarios uncoverable by any design)",
+  "design": {
+   "N": {
+    "Alk electrolysis": 20,
+    "Dry reforming": 0,
+    "Gasification": 5,
+    "PEM electrolysis": 0,
+    "Steam reforming": 0
+   },
+   "cap_storage": 3157.0,
+   "Cap": {
+    "Pelletisation": 222572.36736069102,
+    "PV plant": 1113148088.8952858,
+    "Wind turbine": 273576156.39600796,
+    "Combustion": 3525015.8336437065,
+    "Reverse osmosis": 0.0,
+    "Adsorption": 0.0,
+    "Deionisation": 183000.0,
+    "Anaerobic digestion": 0.0,
+    "Membrane": 0.0
+   }
+  },
+  "log": [
+   {
+    "iter": 0,
+    "active": 1,
+    "cost_nominal_per_kg": 5.151884661748377,
+    "n_violated": 650,
+    "n_uncoverable": 0,
+    "viol_demand": 650,
+    "viol_emission": 262,
+    "N": {
+     "Alk electrolysis": 20,
+     "Dry reforming": 0,
+     "Gasification": 0,
+     "PEM electrolysis": 0,
+     "Steam reforming": 0
+    },
+    "t": 617
+   },
+   {
+    "iter": 1,
+    "active": 7,
+    "cost_nominal_per_kg": 6.426890483044839,
+    "n_violated": 121,
+    "n_uncoverable": 149,
+    "viol_demand": 150,
+    "viol_emission": 156,
+    "N": {
+     "Alk electrolysis": 20,
+     "Dry reforming": 0,
+     "Gasification": 5,
+     "PEM electrolysis": 0,
+     "Steam reforming": 0
+    },
+    "t": 1765
+   },
+   {
+    "iter": 2,
+    "active": 13,
+    "cost_nominal_per_kg": 6.607733235434936,
+    "n_violated": 0,
+    "n_uncoverable": 194,
+    "viol_demand": 50,
+    "viol_emission": 156,
+    "N": {
+     "Alk electrolysis": 20,
+     "Dry reforming": 0,
+     "Gasification": 5,
+     "PEM electrolysis": 0,
+     "Steam reforming": 0
+    },
+    "t": 2455
+   }
+  ],
+  "cost_nominal_per_kg": 6.607733235434936,
+  "n_active": 13,
+  "n_uncoverable": 194,
+  "uncoverable_years": [
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017
+  ],
+  "frac_uncoverable": 0.29846153846153844
+ },
+ "test": [
+  {
+   "design": "comply(new)",
+   "cost_expected": 6.769694963350256,
+   "n": 600,
+   "short_rate": 0.0,
+   "emis_rate": 0.25666666666666665,
+   "emis_rate_338": 0.21166666666666667,
+   "mean_short_frac": 1.2568918583517678e-16,
+   "p95_short_frac": 1.4909749209392264e-16,
+   "e_median": 1.8051005026911375,
+   "e_p95": 6.025829580432816,
+   "e_max": 8.755676608821211
+  },
+  {
+   "design": "nominal",
+   "cost_expected": 5.278711785296605,
+   "n": 600,
+   "short_rate": 1.0,
+   "emis_rate": 0.4,
+   "emis_rate_338": 0.36666666666666664,
+   "mean_short_frac": 0.027478336314367937,
+   "p95_short_frac": 0.03821293207239249,
+   "e_median": 2.5392180533399626,
+   "e_p95": 8.713227442178535,
+   "e_max": 13.014471295875886
+  }
+ ]
+}

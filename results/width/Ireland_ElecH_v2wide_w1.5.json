@@ -1,0 +1,109 @@
+{
+ "region": "Ireland",
+ "tech": "ElecH",
+ "lcaset": "v2wide",
+ "width": 1.5,
+ "m2": {
+  "region": "Ireland",
+  "tech": "ElecH",
+  "comply": true,
+  "lcaset": "v2wide",
+  "width": 1.5,
+  "status": "converged: no violated coverable training scenario",
+  "design": {
+   "N": {
+    "Alk electrolysis": 4,
+    "PEM electrolysis": 0
+   },
+   "cap_storage": 1.3642420526593924e-12,
+   "Cap": {
+    "Pelletisation": 16219.548529042393,
+    "PV plant": 44458740.91559901,
+    "Wind turbine": 162759344.8645815,
+    "Wind turbine offshore": 0.0,
+    "Combustion": 84254833.66204283,
+    "Reverse osmosis": -0.0,
+    "Deionisation": 36486.48648648649,
+    "Anaerobic digestion": 0.0,
+    "Membrane": 0.0
+   }
+  },
+  "log": [
+   {
+    "iter": 0,
+    "active": 1,
+    "cost_nominal_per_kg": 5.213709612735903,
+    "n_violated": 650,
+    "n_uncoverable": 0,
+    "viol_demand": 650,
+    "viol_emission": 201,
+    "N": {
+     "Alk electrolysis": 4,
+     "PEM electrolysis": 0
+    },
+    "t": 146
+   },
+   {
+    "iter": 1,
+    "active": 7,
+    "cost_nominal_per_kg": 6.234109141639561,
+    "n_violated": 4,
+    "n_uncoverable": 0,
+    "viol_demand": 0,
+    "viol_emission": 4,
+    "N": {
+     "Alk electrolysis": 4,
+     "PEM electrolysis": 0
+    },
+    "t": 289
+   },
+   {
+    "iter": 2,
+    "active": 11,
+    "cost_nominal_per_kg": 6.365177110734135,
+    "n_violated": 0,
+    "n_uncoverable": 0,
+    "viol_demand": 0,
+    "viol_emission": 0,
+    "N": {
+     "Alk electrolysis": 4,
+     "PEM electrolysis": 0
+    },
+    "t": 433
+   }
+  ],
+  "cost_nominal_per_kg": 6.365177110734135,
+  "n_active": 11,
+  "n_uncoverable": 0,
+  "uncoverable_years": [],
+  "frac_uncoverable": 0.0
+ },
+ "test": [
+  {
+   "design": "comply(new)",
+   "cost_expected": 6.581320383144734,
+   "n": 600,
+   "short_rate": 0.0,
+   "emis_rate": 0.028333333333333332,
+   "emis_rate_338": 0.02,
+   "mean_short_frac": 8.043804305762698e-17,
+   "p95_short_frac": 8.043804305762698e-17,
+   "e_median": 1.1363515068838308,
+   "e_p95": 2.5165167755341535,
+   "e_max": 4.075598084087058
+  },
+  {
+   "design": "nominal",
+   "cost_expected": 5.399050951437413,
+   "n": 600,
+   "short_rate": 1.0,
+   "emis_rate": 0.31166666666666665,
+   "emis_rate_338": 0.27,
+   "mean_short_frac": 0.038663117079910984,
+   "p95_short_frac": 0.058987382738356776,
+   "e_median": 2.213431024343943,
+   "e_p95": 6.81007163006491,
+   "e_max": 10.115567020537826
+  }
+ ]
+}
