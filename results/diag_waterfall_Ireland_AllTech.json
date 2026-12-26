@@ -1,0 +1,50 @@
+[
+ {
+  "step": "0 base formulation",
+  "cap": 3.0,
+  "cost": 2.5247910692150124,
+  "env": 0.6044483981398622
+ },
+ {
+  "step": "0 base formulation",
+  "cap": null,
+  "cost": 2.524791069215012,
+  "env": 0.6044483981398622
+ },
+ {
+  "step": "1 + data fix",
+  "cap": 3.0,
+  "cost": 2.5247910692150124,
+  "env": 0.6044483981398622
+ },
+ {
+  "step": "1 + data fix",
+  "cap": null,
+  "cost": 2.524791069215012,
+  "env": 0.6044483981398622
+ },
+ {
+  "step": "2 + first-stage capacities",
+  "cap": 3.0,
+  "cost": 2.5247910692150133,
+  "env": 0.6044483981398627
+ },
+ {
+  "step": "2 + first-stage capacities",
+  "cap": null,
+  "cost": 2.5247910692150124,
+  "env": 0.6044483981398631
+ },
+ {
+  "step": "3 + locked LCA mode values",
+  "cap": 3.0,
+  "cost": 2.5247910692150124,
+  "env": 0.49335821082459463
+ },
+ {
+  "step": "3 + locked LCA mode values",
+  "cap": null,
+  "cost": 2.5247910692150124,
+  "env": 0.4933582108245949
+ }
+]
