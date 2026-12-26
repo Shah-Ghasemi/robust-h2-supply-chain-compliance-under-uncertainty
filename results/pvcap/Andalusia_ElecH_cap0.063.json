@@ -1,0 +1,142 @@
+{
+ "region": "Andalusia",
+ "tech": "ElecH",
+ "pv_cap": 0.063,
+ "solver": "gurobi",
+ "m2": {
+  "region": "Andalusia",
+  "tech": "ElecH",
+  "comply": true,
+  "lcaset": "v2wide",
+  "width": 1.0,
+  "status": "converged: no violated coverable training scenario (50 of 650 scenarios uncoverable by any design)",
+  "design": {
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "cap_storage": 1.0,
+   "Cap": {
+    "Pelletisation": 5696.002275548573,
+    "PV plant": 1113148088.8952858,
+    "Wind turbine": 253921022.35986125,
+    "Combustion": 10087319.3987774,
+    "Reverse osmosis": 0.0,
+    "Adsorption": 0.0,
+    "Deionisation": 183000.0,
+    "Anaerobic digestion": 0.0,
+    "Membrane": 0.0
+   }
+  },
+  "log": [
+   {
+    "iter": 0,
+    "active": 1,
+    "cost_nominal_per_kg": 5.151884661748377,
+    "n_violated": 650,
+    "n_uncoverable": 0,
+    "viol_demand": 650,
+    "viol_emission": 26,
+    "N": {
+     "Alk electrolysis": 20,
+     "PEM electrolysis": 0
+    },
+    "t": 587
+   },
+   {
+    "iter": 1,
+    "active": 7,
+    "cost_nominal_per_kg": 5.488429915577475,
+    "n_violated": 250,
+    "n_uncoverable": 0,
+    "viol_demand": 250,
+    "viol_emission": 1,
+    "N": {
+     "Alk electrolysis": 20,
+     "PEM electrolysis": 0
+    },
+    "t": 1189
+   },
+   {
+    "iter": 2,
+    "active": 13,
+    "cost_nominal_per_kg": 5.730431269956715,
+    "n_violated": 1,
+    "n_uncoverable": 50,
+    "viol_demand": 50,
+    "viol_emission": 1,
+    "N": {
+     "Alk electrolysis": 20,
+     "PEM electrolysis": 0
+    },
+    "t": 1966
+   },
+   {
+    "iter": 3,
+    "active": 14,
+    "cost_nominal_per_kg": 5.755832980833426,
+    "n_violated": 0,
+    "n_uncoverable": 50,
+    "viol_demand": 50,
+    "viol_emission": 0,
+    "N": {
+     "Alk electrolysis": 20,
+     "PEM electrolysis": 0
+    },
+    "t": 2589
+   }
+  ],
+  "cost_nominal_per_kg": 5.755832980833426,
+  "n_active": 14,
+  "n_uncoverable": 50,
+  "uncoverable_years": [
+   2009
+  ],
+  "frac_uncoverable": 0.07692307692307693
+ },
+ "test": [
+  {
+   "design": "nominal",
+   "cost_expected": 5.279639403622344,
+   "n": 600,
+   "short_rate": 1.0,
+   "emis_rate": 0.03666666666666667,
+   "emis_rate_338": 0.0,
+   "mean_short_frac": 0.02747833631436767,
+   "p95_short_frac": 0.03821293207239229,
+   "e_median": 2.491170388801792,
+   "e_p95": 2.9711127974023475,
+   "e_max": 3.1183003581651842
+  },
+  {
+   "design": "demand-robust",
+   "cost_expected": 5.831065439470973,
+   "n": 600,
+   "short_rate": 0.16666666666666666,
+   "emis_rate": 0.0,
+   "emis_rate_338": 0.0,
+   "mean_short_frac": 0.00037649307016682655,
+   "p95_short_frac": 0.0022589593753594983,
+   "e_median": 2.331789110540828,
+   "e_p95": 2.839253387074826,
+   "e_max": 2.95556853315114
+  },
+  {
+   "design": "comply(new)",
+   "cost_expected": 5.86458973236329,
+   "n": 600,
+   "short_rate": 0.16666666666666666,
+   "emis_rate": 0.0,
+   "emis_rate_338": 0.0,
+   "mean_short_frac": 0.0002547285405188421,
+   "p95_short_frac": 0.001528372029111704,
+   "e_median": 2.3259871041620026,
+   "e_p95": 2.8295809929060396,
+   "e_max": 2.949509053362467
+  }
+ ],
+ "test_causes": {
+  "coverable": 500,
+  "demand": 100
+ }
+}

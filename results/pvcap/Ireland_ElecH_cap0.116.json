@@ -1,0 +1,111 @@
+{
+ "region": "Ireland",
+ "tech": "ElecH",
+ "pv_cap": 0.116,
+ "solver": "gurobi",
+ "m2": {
+  "region": "Ireland",
+  "tech": "ElecH",
+  "comply": true,
+  "lcaset": "v2wide",
+  "width": 1.0,
+  "status": "converged: no violated coverable training scenario",
+  "design": {
+   "N": {
+    "Alk electrolysis": 4,
+    "PEM electrolysis": 0
+   },
+   "cap_storage": 0.0,
+   "Cap": {
+    "Pelletisation": 0.0,
+    "PV plant": 105525236.62153904,
+    "Wind turbine": 106909567.43250884,
+    "Wind turbine offshore": 0.0,
+    "Combustion": 48544756.313408665,
+    "Reverse osmosis": 0.0,
+    "Deionisation": 36486.486486485235,
+    "Anaerobic digestion": 0.0,
+    "Membrane": 0.0
+   }
+  },
+  "log": [
+   {
+    "iter": 0,
+    "active": 1,
+    "cost_nominal_per_kg": 5.213709612735903,
+    "n_violated": 650,
+    "n_uncoverable": 0,
+    "viol_demand": 650,
+    "viol_emission": 70,
+    "N": {
+     "Alk electrolysis": 4,
+     "PEM electrolysis": 0
+    },
+    "t": 85
+   },
+   {
+    "iter": 1,
+    "active": 7,
+    "cost_nominal_per_kg": 5.880811688691531,
+    "n_violated": 0,
+    "n_uncoverable": 0,
+    "viol_demand": 0,
+    "viol_emission": 0,
+    "N": {
+     "Alk electrolysis": 4,
+     "PEM electrolysis": 0
+    },
+    "t": 172
+   }
+  ],
+  "cost_nominal_per_kg": 5.880811688691531,
+  "n_active": 7,
+  "n_uncoverable": 0,
+  "uncoverable_years": [],
+  "frac_uncoverable": 0.0
+ },
+ "test": [
+  {
+   "design": "nominal",
+   "cost_expected": 5.400473351913273,
+   "n": 600,
+   "short_rate": 1.0,
+   "emis_rate": 0.12166666666666667,
+   "emis_rate_338": 0.075,
+   "mean_short_frac": 0.038663117079910984,
+   "p95_short_frac": 0.058987382738356776,
+   "e_median": 2.0518612228019473,
+   "e_p95": 3.463411770093643,
+   "e_max": 4.09712757665463
+  },
+  {
+   "design": "demand-robust",
+   "cost_expected": 5.974524700962198,
+   "n": 600,
+   "short_rate": 0.16666666666666666,
+   "emis_rate": 0.01,
+   "emis_rate_338": 0.0,
+   "mean_short_frac": 0.0006321249604976435,
+   "p95_short_frac": 0.0037927497629864563,
+   "e_median": 1.5683692925963744,
+   "e_p95": 2.562857851356399,
+   "e_max": 3.262587739898737
+  },
+  {
+   "design": "comply(new)",
+   "cost_expected": 6.061028389021819,
+   "n": 600,
+   "short_rate": 0.16666666666666666,
+   "emis_rate": 0.0,
+   "emis_rate_338": 0.0,
+   "mean_short_frac": 0.0004854382156444719,
+   "p95_short_frac": 0.002912629293694932,
+   "e_median": 1.5875750046834796,
+   "e_p95": 2.314769707087225,
+   "e_max": 2.7936428809618907
+  }
+ ],
+ "test_causes": {
+  "coverable": 600
+ }
+}
