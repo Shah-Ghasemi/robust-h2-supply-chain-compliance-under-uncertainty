@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper and this repository."
+title: "The cost and limits of carbon compliance: robust hydrogen supply-chain design under life-cycle emission and weather uncertainty (code and data)"
+type: software
+authors:
+  - family-names: "Ghasemi Dehcheshmeh"
+    given-names: "Shahrokh"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0009-1433-9172"
+  - family-names: "Ghadirinejad"
+    given-names: "Nickyar"
+    affiliation: "Independent Researcher"
+  - family-names: "Ghadiri Nejad"
+    given-names: "Mazyar"
+    affiliation: "Cyprus International University"
+    orcid: "https://orcid.org/0000-0002-8207-2387"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/Shah-Ghasemi/robust-h2-supply-chain-compliance-under-uncertainty"
+# doi: "10.5281/zenodo.25661731"
+keywords:
+  - hydrogen supply chain
+  - robust optimization
+  - scenario approach
+  - life-cycle assessment
+  - EU Taxonomy
+  - mixed-integer linear programming
+preferred-citation:
+  type: article
+  title: "The cost and limits of carbon compliance: robust hydrogen supply-chain design under life-cycle emission and weather uncertainty"
+  authors:
+    - family-names: "Ghasemi Dehcheshmeh"
+      given-names: "Shahrokh"
+      affiliation: "Cyprus International University"
+      orcid: "https://orcid.org/0009-0009-1433-9172"
+    - family-names: "Ghadirinejad"
+      given-names: "Nickyar"
+      affiliation: "Cyprus International University"
+    - family-names: "Ghadiri Nejad"
+      given-names: "Mazyar"
+      affiliation: "Cyprus International University"
+      orcid: "https://orcid.org/0000-0002-8207-2387"
+  journal: "Academia Green Energy"
+  year: 2026
+  # doi: "<paper DOI>"
