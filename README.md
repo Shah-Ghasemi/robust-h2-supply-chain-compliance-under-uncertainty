@@ -7,7 +7,7 @@
 [![Solver](https://img.shields.io/badge/solver-HiGHS%20%7C%20Gurobi-orange)](#requirements)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data%20%26%20results-CC%20BY%204.0-lightgrey)](LICENSE-DATA.md)
-[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.25661731)](#citation)
+[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.25661731-blue)](#citation)
 
 Code, inputs and results for the paper *The cost and limits of carbon compliance: robust hydrogen supply-chain design under life-cycle emission and weather uncertainty* (under review, Academia Green Energy).
 
