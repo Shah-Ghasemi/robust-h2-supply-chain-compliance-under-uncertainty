@@ -1,0 +1,68 @@
+{
+ "region": "Ireland",
+ "tech": "ElecH",
+ "comply": false,
+ "lcaset": "v2wide",
+ "status": "converged: no violated training scenario",
+ "design": {
+  "N": {
+   "Alk electrolysis": 4,
+   "PEM electrolysis": 0
+  },
+  "cap_storage": 5.0515240537494035e-12,
+  "Cap": {
+   "Pelletisation": -0.0,
+   "PV plant": 138858377.66880286,
+   "Wind turbine": 136132964.89306697,
+   "Wind turbine offshore": 0.0,
+   "Combustion": 0.0,
+   "Reverse osmosis": 0.0,
+   "Deionisation": 36486.486486486494,
+   "Anaerobic digestion": 0.0,
+   "Membrane": 0.0
+  }
+ },
+ "log": [
+  {
+   "iter": 0,
+   "active": 1,
+   "cost_nominal_per_kg": 5.2137096127359035,
+   "n_violated": 650,
+   "viol_demand": 650,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 4,
+    "PEM electrolysis": 0
+   },
+   "t": 154
+  },
+  {
+   "iter": 1,
+   "active": 7,
+   "cost_nominal_per_kg": 5.823446879176405,
+   "n_violated": 50,
+   "viol_demand": 50,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 4,
+    "PEM electrolysis": 0
+   },
+   "t": 313
+  },
+  {
+   "iter": 2,
+   "active": 13,
+   "cost_nominal_per_kg": 5.823493047644996,
+   "n_violated": 0,
+   "viol_demand": 0,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 4,
+    "PEM electrolysis": 0
+   },
+   "t": 473
+  }
+ ],
+ "cost_nominal_per_kg": 5.823493047644996,
+ "n_active": 13
+}

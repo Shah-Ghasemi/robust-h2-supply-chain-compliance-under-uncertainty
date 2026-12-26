@@ -1,0 +1,88 @@
+{
+ "region": "Andalusia",
+ "tech": "AllTech",
+ "comply": true,
+ "lcaset": "v2",
+ "status": "converged: no violated coverable training scenario (50 of 650 scenarios uncoverable by any design)",
+ "design": {
+  "N": {
+   "Alk electrolysis": 20,
+   "Dry reforming": 0,
+   "Gasification": 0,
+   "PEM electrolysis": 0,
+   "Steam reforming": 0
+  },
+  "cap_storage": 4.548127004568778e-12,
+  "Cap": {
+   "Pelletisation": 1178.4511223387929,
+   "PV plant": 1113148088.895289,
+   "Wind turbine": 249632150.33888718,
+   "Combustion": 3525015.833641295,
+   "Reverse osmosis": 0.0,
+   "Adsorption": 0.0,
+   "Deionisation": 183000.0000000001,
+   "Anaerobic digestion": 0.0,
+   "Membrane": 0.0
+  }
+ },
+ "log": [
+  {
+   "iter": 0,
+   "active": 1,
+   "cost_nominal_per_kg": 5.151884661748377,
+   "n_violated": 650,
+   "n_uncoverable": 0,
+   "viol_demand": 650,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "Dry reforming": 0,
+    "Gasification": 0,
+    "PEM electrolysis": 0,
+    "Steam reforming": 0
+   },
+   "t": 1310
+  },
+  {
+   "iter": 1,
+   "active": 7,
+   "cost_nominal_per_kg": 5.488429915577475,
+   "n_violated": 250,
+   "n_uncoverable": 0,
+   "viol_demand": 250,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "Dry reforming": 0,
+    "Gasification": 0,
+    "PEM electrolysis": 0,
+    "Steam reforming": 0
+   },
+   "t": 2664
+  },
+  {
+   "iter": 2,
+   "active": 13,
+   "cost_nominal_per_kg": 5.730431269956719,
+   "n_violated": 0,
+   "n_uncoverable": 50,
+   "viol_demand": 50,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "Dry reforming": 0,
+    "Gasification": 0,
+    "PEM electrolysis": 0,
+    "Steam reforming": 0
+   },
+   "t": 4734
+  }
+ ],
+ "cost_nominal_per_kg": 5.730431269956719,
+ "n_active": 13,
+ "n_uncoverable": 50,
+ "uncoverable_years": [
+  2009
+ ],
+ "frac_uncoverable": 0.07692307692307693
+}
