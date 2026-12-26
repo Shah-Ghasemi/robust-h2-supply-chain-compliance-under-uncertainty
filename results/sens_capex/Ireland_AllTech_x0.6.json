@@ -1,0 +1,16 @@
+{
+ "region": "Ireland",
+ "tech": "AllTech",
+ "capex_mult": 0.6,
+ "lcaset": "v2wide",
+ "nominal_cost": 1.8674170003235362,
+ "nominal_env": 0.5211910165082996,
+ "demand_cost": 1.9097971271655418,
+ "demand_status": "converged: no violated coverable training scenario",
+ "n_uncoverable_demand": 0,
+ "comply_cost": 1.9097971271655418,
+ "comply_status": "converged: no violated coverable training scenario",
+ "n_uncoverable_comply": 0,
+ "price_reliability_pct": 2.2694516990400726,
+ "price_compliance_pct": 0.0
+}

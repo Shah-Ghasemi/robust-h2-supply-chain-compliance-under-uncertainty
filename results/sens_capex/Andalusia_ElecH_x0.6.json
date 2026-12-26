@@ -1,0 +1,16 @@
+{
+ "region": "Andalusia",
+ "tech": "ElecH",
+ "capex_mult": 0.6,
+ "lcaset": "v2wide",
+ "nominal_cost": 3.3340158810807945,
+ "nominal_env": 2.491270308115492,
+ "demand_cost": 3.6589560705188755,
+ "demand_status": "converged: no violated coverable training scenario (50 of 650 scenarios uncoverable by any design)",
+ "n_uncoverable_demand": 50,
+ "comply_cost": 5.255407984282602,
+ "comply_status": "converged: no violated coverable training scenario (207 of 650 scenarios uncoverable by any design)",
+ "n_uncoverable_comply": 207,
+ "price_reliability_pct": 9.746210007036455,
+ "price_compliance_pct": 43.631349570625865
+}
