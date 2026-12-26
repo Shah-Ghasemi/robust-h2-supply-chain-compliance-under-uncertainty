@@ -1,0 +1,89 @@
+{
+ "region": "Andalusia",
+ "tech": "ElecH",
+ "comply": false,
+ "lcaset": "v2",
+ "status": "master infeasible/failed with 25 active scenarios: solver failed (infeasible or numerical): A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then y",
+ "design": {
+  "N": {
+   "Alk electrolysis": 20,
+   "PEM electrolysis": 0
+  },
+  "cap_storage": 2881.6376991354787,
+  "Cap": {
+   "Pelletisation": 1186.9229234830934,
+   "PV plant": 936905814.362904,
+   "Wind turbine": 244349683.998525,
+   "Combustion": 3537755.3428321863,
+   "Reverse osmosis": 0.0,
+   "Adsorption": 0.0,
+   "Deionisation": 185564.88549618318,
+   "Anaerobic digestion": 0.0,
+   "Membrane": 0.0
+  }
+ },
+ "log": [
+  {
+   "iter": 0,
+   "active": 1,
+   "cost_nominal_per_kg": 5.151884661748377,
+   "n_violated": 650,
+   "n_uncoverable": 0,
+   "viol_demand": 650,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "t": 739
+  },
+  {
+   "iter": 1,
+   "active": 7,
+   "cost_nominal_per_kg": 5.434387403981161,
+   "n_violated": 200,
+   "n_uncoverable": 0,
+   "viol_demand": 200,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "t": 1701
+  },
+  {
+   "iter": 2,
+   "active": 13,
+   "cost_nominal_per_kg": 5.477980418230245,
+   "n_violated": 100,
+   "n_uncoverable": 0,
+   "viol_demand": 100,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "t": 2682
+  },
+  {
+   "iter": 3,
+   "active": 19,
+   "cost_nominal_per_kg": 5.524871524035639,
+   "n_violated": 50,
+   "n_uncoverable": 0,
+   "viol_demand": 50,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "t": 3934
+  }
+ ],
+ "cost_nominal_per_kg": 5.524871524035639,
+ "n_active": 25,
+ "n_uncoverable": 0,
+ "uncoverable_years": [],
+ "frac_uncoverable": 0.0,
+ "storage_capex_eur_per_kg": 100.0
+}

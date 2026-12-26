@@ -1,0 +1,70 @@
+{
+ "region": "Ireland",
+ "tech": "AllTech",
+ "comply": false,
+ "lcaset": "v2",
+ "status": "converged: no violated coverable training scenario",
+ "design": {
+  "N": {
+   "Alk electrolysis": 1,
+   "Dry reforming": 0,
+   "Gasification": 1,
+   "PEM electrolysis": 0,
+   "Steam reforming": 0
+  },
+  "cap_storage": 473.0507954280979,
+  "Cap": {
+   "Pelletisation": 45522.0,
+   "PV plant": 20014903.19423807,
+   "Wind turbine": 3961877.6985257864,
+   "Wind turbine offshore": 0.0,
+   "Combustion": 0.0,
+   "Reverse osmosis": 0.0,
+   "Deionisation": 1076.9318926035176,
+   "Anaerobic digestion": 0.0,
+   "Membrane": 0.0
+  }
+ },
+ "log": [
+  {
+   "iter": 0,
+   "active": 1,
+   "cost_nominal_per_kg": 2.5269310222910173,
+   "n_violated": 600,
+   "n_uncoverable": 0,
+   "viol_demand": 600,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 1,
+    "Dry reforming": 0,
+    "Gasification": 1,
+    "PEM electrolysis": 0,
+    "Steam reforming": 0
+   },
+   "t": 229
+  },
+  {
+   "iter": 1,
+   "active": 7,
+   "cost_nominal_per_kg": 2.5399327895646104,
+   "n_violated": 0,
+   "n_uncoverable": 0,
+   "viol_demand": 0,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 1,
+    "Dry reforming": 0,
+    "Gasification": 1,
+    "PEM electrolysis": 0,
+    "Steam reforming": 0
+   },
+   "t": 502
+  }
+ ],
+ "cost_nominal_per_kg": 2.5399327895646104,
+ "n_active": 7,
+ "n_uncoverable": 0,
+ "uncoverable_years": [],
+ "frac_uncoverable": 0.0,
+ "storage_capex_eur_per_kg": 0.0
+}

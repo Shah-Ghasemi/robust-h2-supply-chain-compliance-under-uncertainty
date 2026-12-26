@@ -1,0 +1,19 @@
+{
+ "region": "Andalusia",
+ "tech": "ElecH",
+ "design": "Andalusia_ElecH_demand_v2_s100_gurobi",
+ "lcaset": "v2",
+ "storage_capex": 100.0,
+ "cost_nominal": 5.5281077162571295,
+ "cap_storage_t": 2940.694056353641,
+ "cost_expected": 5.570530819079198,
+ "n": 600,
+ "short_rate": 0.0,
+ "emis_rate": 0.0,
+ "emis_rate_338": 0.0,
+ "mean_short_frac": 3.354693572113259e-18,
+ "p95_short_frac": 1.490974920939226e-17,
+ "e_median": 1.2778108257022849,
+ "e_p95": 1.480225556902711,
+ "e_max": 1.5628778360667166
+}

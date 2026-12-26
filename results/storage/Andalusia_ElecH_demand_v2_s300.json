@@ -1,0 +1,89 @@
+{
+ "region": "Andalusia",
+ "tech": "ElecH",
+ "comply": false,
+ "lcaset": "v2",
+ "status": "converged: no violated coverable training scenario",
+ "design": {
+  "N": {
+   "Alk electrolysis": 20,
+   "PEM electrolysis": 0
+  },
+  "cap_storage": 2619.9014875046055,
+  "Cap": {
+   "Pelletisation": 2334.328002640618,
+   "PV plant": 938686702.9375737,
+   "Wind turbine": 254668039.56590876,
+   "Combustion": 5325985.623606339,
+   "Reverse osmosis": 5.0775383897416766e-11,
+   "Adsorption": 0.0,
+   "Deionisation": 185564.8854961834,
+   "Anaerobic digestion": 0.0,
+   "Membrane": 0.0
+  }
+ },
+ "log": [
+  {
+   "iter": 0,
+   "active": 1,
+   "cost_nominal_per_kg": 5.151884661748377,
+   "n_violated": 650,
+   "n_uncoverable": 0,
+   "viol_demand": 650,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "t": 1282
+  },
+  {
+   "iter": 1,
+   "active": 7,
+   "cost_nominal_per_kg": 5.488429915577475,
+   "n_violated": 250,
+   "n_uncoverable": 0,
+   "viol_demand": 250,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "t": 2541
+  },
+  {
+   "iter": 2,
+   "active": 13,
+   "cost_nominal_per_kg": 5.7859640222424105,
+   "n_violated": 50,
+   "n_uncoverable": 0,
+   "viol_demand": 50,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "t": 3874
+  },
+  {
+   "iter": 3,
+   "active": 19,
+   "cost_nominal_per_kg": 5.7923516530012344,
+   "n_violated": 0,
+   "n_uncoverable": 0,
+   "viol_demand": 0,
+   "viol_emission": 0,
+   "N": {
+    "Alk electrolysis": 20,
+    "PEM electrolysis": 0
+   },
+   "t": 5263
+  }
+ ],
+ "cost_nominal_per_kg": 5.7923516530012344,
+ "n_active": 19,
+ "n_uncoverable": 0,
+ "uncoverable_years": [],
+ "frac_uncoverable": 0.0,
+ "storage_capex_eur_per_kg": 300.0
+}

@@ -1,0 +1,19 @@
+{
+ "region": "Andalusia",
+ "tech": "ElecH",
+ "design": "Andalusia_ElecH_demand_v2_s10",
+ "lcaset": "v2",
+ "storage_capex": 10.0,
+ "cost_nominal": 5.438253451919636,
+ "cap_storage_t": 4603.695049770642,
+ "cost_expected": 5.4657302860247885,
+ "n": 600,
+ "short_rate": 0.0,
+ "emis_rate": 0.0,
+ "emis_rate_338": 0.0,
+ "mean_short_frac": 0.0,
+ "p95_short_frac": 0.0,
+ "e_median": 1.2833561165032528,
+ "e_p95": 1.4919204331831721,
+ "e_max": 1.5750372356458007
+}

@@ -1,0 +1,19 @@
+{
+ "region": "Ireland",
+ "tech": "ElecH",
+ "design": "Ireland_ElecH_demand_v2_s0",
+ "lcaset": "v2",
+ "storage_capex": 0.0,
+ "cost_nominal": 5.460472663730073,
+ "cap_storage_t": 764.9385950976038,
+ "cost_expected": 5.541531780088935,
+ "n": 600,
+ "short_rate": 0.3333333333333333,
+ "emis_rate": 0.0,
+ "emis_rate_338": 0.0,
+ "mean_short_frac": 0.0037962824912357303,
+ "p95_short_frac": 0.01287793862254371,
+ "e_median": 1.8238583491450258,
+ "e_p95": 2.14350070938992,
+ "e_max": 2.291000542683216
+}
