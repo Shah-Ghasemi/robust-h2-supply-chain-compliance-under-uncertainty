@@ -104,8 +104,8 @@ A machine-readable citation is in [`CITATION.cff`](CITATION.cff). Please also ci
 
 ## Authors
 
-- **Shahrokh Ghasemi Dehcheshmeh** – code, analysis (maintainer), Cyprus International University, [ORCID 0009-0009-1433-9172](https://orcid.org/0009-0009-1433-9172)
-- **Nickyar Ghadirinejad** – 
+- **Shahrokh Ghasemi Dehcheshmeh** – code, analysis (maintainer), Independent Researcher, [ORCID 0009-0009-1433-9172](https://orcid.org/0009-0009-1433-9172)
+- **Nickyar Ghadirinejad** – Independent Researcher
 - **Mazyar Ghadiri Nejad** – Cyprus International University, [ORCID 0000-0002-8207-2387](https://orcid.org/0000-0002-8207-2387)
 
 ## Licence
