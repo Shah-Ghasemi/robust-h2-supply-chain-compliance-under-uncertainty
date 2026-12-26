@@ -1,0 +1,44 @@
+[
+ {
+  "region": "Andalusia",
+  "tech": "ElecH",
+  "design": "demand-robust",
+  "n": 600,
+  "short_rate": 0.16666666666666666,
+  "emis_rate": 0.0,
+  "emis_rate_338": 0.0,
+  "mean_short_frac": 0.000376493069667699,
+  "p95_short_frac": 0.0022589590908578855,
+  "e_median": 2.473209224704855e-06,
+  "e_p95": 0.0005393820589221027,
+  "e_max": 0.0010795799608333168
+ },
+ {
+  "region": "Andalusia",
+  "tech": "AllTech",
+  "design": "nominal",
+  "n": 600,
+  "short_rate": 1.0,
+  "emis_rate": 0.0,
+  "emis_rate_338": 0.0,
+  "mean_short_frac": 0.027478336314367625,
+  "p95_short_frac": 0.03821293207239223,
+  "e_median": 2.473209224704855e-06,
+  "e_p95": 2.4732092247048554e-06,
+  "e_max": 2.4732092247048554e-06
+ },
+ {
+  "region": "Andalusia",
+  "tech": "AllTech",
+  "design": "demand-robust",
+  "n": 600,
+  "short_rate": 0.16666666666666666,
+  "emis_rate": 0.0,
+  "emis_rate_338": 0.0,
+  "mean_short_frac": 0.0003764930696676971,
+  "p95_short_frac": 0.0022589590908578725,
+  "e_median": 2.473209224704855e-06,
+  "e_p95": 0.0005393820589221026,
+  "e_max": 0.0010795799608333166
+ }
+]
